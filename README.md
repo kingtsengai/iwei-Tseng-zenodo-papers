@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#257)
+## 2026-12-24 sprint papers (#249–#258)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #258 | b246 | Analytical Plating-Onset, Diffusion-Induced Fracture, Multi-Stage Protocol Suboptimality, and Electro-Thermal Preheating Bounds for Lithium-Ion Battery Fast Charging | [10.5281/zenodo.25584359](https://doi.org/10.5281/zenodo.25584359) | [https://zenodo.org/records/25584359](https://zenodo.org/records/25584359) | [papers/b246/](papers/b246/) |
 | #257 | b245 | Analytical Lossy Quantum-Noise, Pump-Depletion Compression, Reflection-Stability, and Multiplexed Qubit-Readout Capacity Bounds for Traveling-Wave Parametric Amplifiers | [10.5281/zenodo.25581267](https://doi.org/10.5281/zenodo.25581267) | [https://zenodo.org/records/25581267](https://zenodo.org/records/25581267) | [papers/b245/](papers/b245/) |
 | #256 | b240 | Exact Coupled Thermal-PDN Stability Boundaries, Temperature-Amplified IR-Drop Bounds, and Microchannel Cooling Criteria for kW-Class GPU-HBM3e Packages | [10.5281/zenodo.25577815](https://doi.org/10.5281/zenodo.25577815) | [https://zenodo.org/records/25577815](https://zenodo.org/records/25577815) | — |
 | #255 | b244 | Analytical Spur, Metastability, and Calibration-Energy Bounds for 112–224 Gb/s Time-Interleaved SAR and Pipelined-SAR ADCs | [10.5281/zenodo.25577187](https://doi.org/10.5281/zenodo.25577187) | [https://zenodo.org/records/25577187](https://zenodo.org/records/25577187) | — |
