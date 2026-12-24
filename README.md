@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#272)
+## 2026-12-24 sprint papers (#249–#273)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #273 | b261 | Analytical Strip-Length Optimum of a Barrel-Wound Spiral Power Spring for Maximum Stored Energy at Prescribed Barrel, Arbor and Strip Thickness | [10.5281/zenodo.25616890](https://doi.org/10.5281/zenodo.25616890) | [https://zenodo.org/records/25616890](https://zenodo.org/records/25616890) | [papers/b261/](papers/b261/) |
 | #272 | b260 | Analytical Thickness Optimum of a Belleville Disc Spring for Maximum Stored Energy at Prescribed Outside Diameter and Overall Height | [10.5281/zenodo.25616138](https://doi.org/10.5281/zenodo.25616138) | [https://zenodo.org/records/25616138](https://zenodo.org/records/25616138) | [papers/b260/](papers/b260/) |
 | #271 | b259 | Analytical Spring-Index Optimum of a Helical Compression Spring for Maximum Stored Energy at Prescribed Outside Diameter and Solid Length | [10.5281/zenodo.25615202](https://doi.org/10.5281/zenodo.25615202) | [https://zenodo.org/records/25615202](https://zenodo.org/records/25615202) | [papers/b259/](papers/b259/) |
 | #270 | b258 | Analytical Belt-Thickness Optimum of a Flat Belt Drive for Maximum Transmitted Power with Bending and Centrifugal Stresses | [10.5281/zenodo.25614592](https://doi.org/10.5281/zenodo.25614592) | [https://zenodo.org/records/25614592](https://zenodo.org/records/25614592) | [papers/b258/](papers/b258/) |
