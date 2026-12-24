@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#264)
+## 2026-12-24 sprint papers (#249–#265)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #265 | b253 | Analytical Inner-Radius Optimum of a Concentric Annular Duct with a Uniformly Heated Inner Wall for Minimum Exit Wall Temperature at Fixed Pumping Power | [10.5281/zenodo.25603573](https://doi.org/10.5281/zenodo.25603573) | [https://zenodo.org/records/25603573](https://zenodo.org/records/25603573) | [papers/b253/](papers/b253/) |
 | #264 | b252 | Analytical Frequency-Dependent Radius-Ratio Optimum of a Coaxial Line for Minimum Attenuation | [10.5281/zenodo.25598601](https://doi.org/10.5281/zenodo.25598601) | [https://zenodo.org/records/25598601](https://zenodo.org/records/25598601) | [papers/b252/](papers/b252/) |
 | #263 | b251 | Analytical Skin-Effect Correction to Kelvin's Law for the Economic Radius of an Isolated Round Alternating-Current Conductor | [10.5281/zenodo.25594899](https://doi.org/10.5281/zenodo.25594899) | [https://zenodo.org/records/25594899](https://zenodo.org/records/25594899) | [papers/b251/](papers/b251/) |
 | #262 | b250 | Analytical Inner-Conductor Radius Optimum of the Corona Onset Voltage of Coaxial Cylindrical Electrodes under Peek's Onset-Field Law | [10.5281/zenodo.25593038](https://doi.org/10.5281/zenodo.25593038) | [https://zenodo.org/records/25593038](https://zenodo.org/records/25593038) | [papers/b250/](papers/b250/) |
