@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#269)
+## 2026-12-24 sprint papers (#249–#270)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #270 | b258 | Analytical Belt-Thickness Optimum of a Flat Belt Drive for Maximum Transmitted Power with Bending and Centrifugal Stresses | [10.5281/zenodo.25614592](https://doi.org/10.5281/zenodo.25614592) | [https://zenodo.org/records/25614592](https://zenodo.org/records/25614592) | [papers/b258/](papers/b258/) |
 | #269 | b257 | Analytical Nozzle-Diameter Optimum of a Constant-Head Pipeline for Maximum Jet Thrust with Laminar, Quadratic, and Reynolds-Dependent Pipe Losses | [10.5281/zenodo.25612253](https://doi.org/10.5281/zenodo.25612253) | [https://zenodo.org/records/25612253](https://zenodo.org/records/25612253) | [papers/b257/](papers/b257/) |
 | #268 | b256 | Analytical Gap-Ratio Optimum of Concentric Spheres for Minimum Heat Transfer by Combined Conduction and Radiation across a Stagnant Spherical Gap | [10.5281/zenodo.25610630](https://doi.org/10.5281/zenodo.25610630) | [https://zenodo.org/records/25610630](https://zenodo.org/records/25610630) | [papers/b256/](papers/b256/) |
 | #267 | b255 | Analytical Optimum Placement of a Floating Radiation Shield Between Concentric Cylinders under Combined Stagnant-Gas Conduction and Surface Radiation | [10.5281/zenodo.25609321](https://doi.org/10.5281/zenodo.25609321) | [https://zenodo.org/records/25609321](https://zenodo.org/records/25609321) | [papers/b255/](papers/b255/) |
