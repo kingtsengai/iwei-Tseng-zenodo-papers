@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#259)
+## 2026-12-24 sprint papers (#249–#260)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #260 | b248 | Analytical Porosity Optimum of Porous Supercapacitor Electrodes under Galvanostatic Discharge in the Finite Transmission-Line Model | [10.5281/zenodo.25590719](https://doi.org/10.5281/zenodo.25590719) | [https://zenodo.org/records/25590719](https://zenodo.org/records/25590719) | [papers/b248/](papers/b248/) |
 | #259 | b247 | Analytical Fixed-Pumping-Power Joint Optimum of Manifold Division Count and Channel Width for Manifold Microchannel Cold Plates with Graetz Effectiveness | [10.5281/zenodo.25589398](https://doi.org/10.5281/zenodo.25589398) | [https://zenodo.org/records/25589398](https://zenodo.org/records/25589398) | [papers/b247/](papers/b247/) |
 | #258 | b246 | Analytical Plating-Onset, Diffusion-Induced Fracture, Multi-Stage Protocol Suboptimality, and Electro-Thermal Preheating Bounds for Lithium-Ion Battery Fast Charging | [10.5281/zenodo.25584359](https://doi.org/10.5281/zenodo.25584359) | [https://zenodo.org/records/25584359](https://zenodo.org/records/25584359) | [papers/b246/](papers/b246/) |
 | #257 | b245 | Analytical Lossy Quantum-Noise, Pump-Depletion Compression, Reflection-Stability, and Multiplexed Qubit-Readout Capacity Bounds for Traveling-Wave Parametric Amplifiers | [10.5281/zenodo.25581267](https://doi.org/10.5281/zenodo.25581267) | [https://zenodo.org/records/25581267](https://zenodo.org/records/25581267) | [papers/b245/](papers/b245/) |
