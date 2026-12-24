@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#271)
+## 2026-12-24 sprint papers (#249–#272)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #272 | b260 | Analytical Thickness Optimum of a Belleville Disc Spring for Maximum Stored Energy at Prescribed Outside Diameter and Overall Height | [10.5281/zenodo.25616138](https://doi.org/10.5281/zenodo.25616138) | [https://zenodo.org/records/25616138](https://zenodo.org/records/25616138) | [papers/b260/](papers/b260/) |
 | #271 | b259 | Analytical Spring-Index Optimum of a Helical Compression Spring for Maximum Stored Energy at Prescribed Outside Diameter and Solid Length | [10.5281/zenodo.25615202](https://doi.org/10.5281/zenodo.25615202) | [https://zenodo.org/records/25615202](https://zenodo.org/records/25615202) | [papers/b259/](papers/b259/) |
 | #270 | b258 | Analytical Belt-Thickness Optimum of a Flat Belt Drive for Maximum Transmitted Power with Bending and Centrifugal Stresses | [10.5281/zenodo.25614592](https://doi.org/10.5281/zenodo.25614592) | [https://zenodo.org/records/25614592](https://zenodo.org/records/25614592) | [papers/b258/](papers/b258/) |
 | #269 | b257 | Analytical Nozzle-Diameter Optimum of a Constant-Head Pipeline for Maximum Jet Thrust with Laminar, Quadratic, and Reynolds-Dependent Pipe Losses | [10.5281/zenodo.25612253](https://doi.org/10.5281/zenodo.25612253) | [https://zenodo.org/records/25612253](https://zenodo.org/records/25612253) | [papers/b257/](papers/b257/) |
