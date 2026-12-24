@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#265)
+## 2026-12-24 sprint papers (#249–#266)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #266 | b254 | Analytical Gap-Ratio Optimum of Concentric Cylinders for Minimum Heat Transfer by Combined Conduction and Radiation across a Stagnant Annular Gap | [10.5281/zenodo.25606064](https://doi.org/10.5281/zenodo.25606064) | [https://zenodo.org/records/25606064](https://zenodo.org/records/25606064) | [papers/b254/](papers/b254/) |
 | #265 | b253 | Analytical Inner-Radius Optimum of a Concentric Annular Duct with a Uniformly Heated Inner Wall for Minimum Exit Wall Temperature at Fixed Pumping Power | [10.5281/zenodo.25603573](https://doi.org/10.5281/zenodo.25603573) | [https://zenodo.org/records/25603573](https://zenodo.org/records/25603573) | [papers/b253/](papers/b253/) |
 | #264 | b252 | Analytical Frequency-Dependent Radius-Ratio Optimum of a Coaxial Line for Minimum Attenuation | [10.5281/zenodo.25598601](https://doi.org/10.5281/zenodo.25598601) | [https://zenodo.org/records/25598601](https://zenodo.org/records/25598601) | [papers/b252/](papers/b252/) |
 | #263 | b251 | Analytical Skin-Effect Correction to Kelvin's Law for the Economic Radius of an Isolated Round Alternating-Current Conductor | [10.5281/zenodo.25594899](https://doi.org/10.5281/zenodo.25594899) | [https://zenodo.org/records/25594899](https://zenodo.org/records/25594899) | [papers/b251/](papers/b251/) |
