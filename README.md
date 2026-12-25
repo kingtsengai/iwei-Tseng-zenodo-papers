@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#299, 51 papers)
+## 2026-12-24 sprint papers (#249–#300, 52 papers)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #300 | b288 | Analytical Tongue-Height Optimum of an Oldham Coupling for Maximum Transmitted Torque at Prescribed Disc Diameter and Tongue Width under Tongue-Bearing, Tongue-Bending, Tongue-Shear and Slotted-Flange Torsion Limits | [10.5281/zenodo.25637772](https://doi.org/10.5281/zenodo.25637772) | [https://zenodo.org/records/25637772](https://zenodo.org/records/25637772) | [papers/b288/](papers/b288/) |
 | #299 | b287 | Analytical Pin-Diameter Optimum of a Transverse Pinned Shaft-and-Hub Joint for Maximum Transmitted Torque at Prescribed Shaft and Hub Diameters under Pin-Shear, Pin-Bending, Bearing and Cross-Drilled Torsion Limits | [10.5281/zenodo.25636660](https://doi.org/10.5281/zenodo.25636660) | [https://zenodo.org/records/25636660](https://zenodo.org/records/25636660) | [papers/b287/](papers/b287/) |
 | #298 | b286 | Analytical Minor-Diameter Optimum of a Straight-Sided Splined Shaft for Maximum Transmitted Torque at Prescribed Major Diameter, Spline Length, Number of Splines and Spline Width under Shaft-Torsion, Spline-Shear, Spline-Bending and Flank-Bearing Limits | [10.5281/zenodo.25635232](https://doi.org/10.5281/zenodo.25635232) | [https://zenodo.org/records/25635232](https://zenodo.org/records/25635232) | [papers/b286/](papers/b286/) |
 | #297 | b285 | Analytical Shaft-Diameter Optimum of a Clamp Coupling for Maximum Transmitted Torque at Prescribed Muff Outer Diameter, Muff Length and Clamping Bolts under Shaft-Torsion, Key-Shear, Key-Crushing, Friction and Muff-Torsion Limits | [10.5281/zenodo.25634134](https://doi.org/10.5281/zenodo.25634134) | [https://zenodo.org/records/25634134](https://zenodo.org/records/25634134) | [papers/b285/](papers/b285/) |
