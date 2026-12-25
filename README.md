@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#284)
+## 2026-12-24 sprint papers (#249–#285)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #285 | b273 | Analytical Cotter-Thickness Optimum of a Gib-and-Cotter Joint for Square Rods for Maximum Axial Load at Prescribed Strap Width, Strap Thickness and Gib-and-Cotter Width under Gib-and-Cotter Shear, Crushing, Strap Tension and End-Shear Limits | [10.5281/zenodo.25623302](https://doi.org/10.5281/zenodo.25623302) | [https://zenodo.org/records/25623302](https://zenodo.org/records/25623302) | [papers/b273/](papers/b273/) |
 | #284 | b272 | Analytical Spigot-Diameter Optimum of a Socket-and-Spigot Cotter Joint for Maximum Axial Load at Prescribed Socket and Socket-Collar Diameters and Cotter Dimensions under Tension, Crushing, End-Shear, Cotter-Bending and Cotter-Shear Limits | [10.5281/zenodo.25622414](https://doi.org/10.5281/zenodo.25622414) | [https://zenodo.org/records/25622414](https://zenodo.org/records/25622414) | [papers/b272/](papers/b272/) |
 | #283 | b271 | Analytical Pin-Diameter Optimum of a Knuckle Joint for Maximum Axial Load at Prescribed Outer Diameter and Eye and Fork Thicknesses under Pin Shear, Crushing and Bending and Eye and Fork Ligament Limits | [10.5281/zenodo.25621408](https://doi.org/10.5281/zenodo.25621408) | [https://zenodo.org/records/25621408](https://zenodo.org/records/25621408) | [papers/b271/](papers/b271/) |
 | #282 | b270 | Analytical Width Optimum of a Square Sunk Key for Maximum Transmitted Torque at Prescribed Shaft Diameter and Key Length under Key Shear, Key Crushing and Keyway-Weakened Shaft Torsion Limits | [10.5281/zenodo.25621001](https://doi.org/10.5281/zenodo.25621001) | [https://zenodo.org/records/25621001](https://zenodo.org/records/25621001) | [papers/b270/](papers/b270/) |
