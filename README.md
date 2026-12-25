@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#292)
+## 2026-12-24 sprint papers (#249–#293)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #293 | b281 | Analytical Rope-Diameter Optimum of a Wire Rope Running over a Sheave for Maximum Axial Load at Prescribed Sheave Diameter and Rope Construction under the Combined Direct-Tension and Bending-Stress Limit | [10.5281/zenodo.25630132](https://doi.org/10.5281/zenodo.25630132) | [https://zenodo.org/records/25630132](https://zenodo.org/records/25630132) | [papers/b281/](papers/b281/) |
 | #292 | b280 | Analytical Face-Width Optimum of a Straight Bevel Gear Pair for Maximum Tangential Tooth Load at Prescribed Outer Cone Distance, Tooth Numbers and Pinion-Shaft Dimensions under Tooth-Bending, Tooth-Wear and Overhung Pinion-Shaft Strength Limits | [10.5281/zenodo.25629280](https://doi.org/10.5281/zenodo.25629280) | [https://zenodo.org/records/25629280](https://zenodo.org/records/25629280) | [papers/b280/](papers/b280/) |
 | #291 | b279 | Analytical Diameter-Quotient Optimum of a Cylindrical Worm Gear Pair for Maximum Tangential Wheel Load at Prescribed Centre Distance, Thread and Tooth Numbers and Face Width under Wheel-Tooth Bending, Wheel-Tooth Wear and Worm-Shaft Strength Limits | [10.5281/zenodo.25628336](https://doi.org/10.5281/zenodo.25628336) | [https://zenodo.org/records/25628336](https://zenodo.org/records/25628336) | [papers/b279/](papers/b279/) |
 | #290 | b278 | Analytical Helix-Angle Optimum of a Helical Gear Pair for Maximum Tangential Tooth Load at Prescribed Pitch Diameter, Tooth Numbers and Face Width under Tooth-Bending, Tooth-Wear and Axial-Thrust Limits | [10.5281/zenodo.25627361](https://doi.org/10.5281/zenodo.25627361) | [https://zenodo.org/records/25627361](https://zenodo.org/records/25627361) | [papers/b278/](papers/b278/) |
