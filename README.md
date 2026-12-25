@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#288)
+## 2026-12-24 sprint papers (#249–#289)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #289 | b277 | Analytical Rivet-Diameter Optimum of a Single-Riveted Lap Joint for Maximum Load per Pitch at Prescribed Pitch and Plate Thickness under Plate Tearing, Rivet Shear and Rivet Crushing Limits | [10.5281/zenodo.25626524](https://doi.org/10.5281/zenodo.25626524) | [https://zenodo.org/records/25626524](https://zenodo.org/records/25626524) | [papers/b277/](papers/b277/) |
 | #288 | b276 | Analytical Bush-Length Optimum of a Bushed-Pin Flexible Coupling for Maximum Transmitted Torque at Prescribed Pin, Bush and Pitch-Circle Dimensions under Bush Bearing, Pin Bending, Pin Maximum-Shear-Stress, Pin Principal-Stress, Pin Shear, Shaft, Key and Flange Limits | [10.5281/zenodo.25625828](https://doi.org/10.5281/zenodo.25625828) | [https://zenodo.org/records/25625828](https://zenodo.org/records/25625828) | [papers/b276/](papers/b276/) |
 | #287 | b275 | Analytical Nominal-Diameter Optimum of a Closed-Body Turnbuckle for Maximum Axial Load at Prescribed Coupler-Nut, Coupler and Thread Dimensions under Rod-Thread Tearing, Thread Shear, Thread Crushing, Coupler-Nut Tearing and Coupler Tearing Limits | [10.5281/zenodo.25624946](https://doi.org/10.5281/zenodo.25624946) | [https://zenodo.org/records/25624946](https://zenodo.org/records/25624946) | [papers/b275/](papers/b275/) |
 | #286 | b274 | Analytical Cotter-Thickness Optimum of a Sleeve-and-Cotter Joint for Maximum Axial Load at Prescribed Sleeve, Enlarged Rod-End and Cotter-Width Dimensions under Cotter Shear, Crushing, Rod and Sleeve Tension at the Slot and End-Shear Limits | [10.5281/zenodo.25624054](https://doi.org/10.5281/zenodo.25624054) | [https://zenodo.org/records/25624054](https://zenodo.org/records/25624054) | [papers/b274/](papers/b274/) |
