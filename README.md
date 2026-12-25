@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#274)
+## 2026-12-24 sprint papers (#249–#275)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #275 | b263 | Analytical Cone-Angle Optimum of a Cone Clutch for Maximum Torque Capacity at Prescribed Outer Radius and Axial Length | [10.5281/zenodo.25617909](https://doi.org/10.5281/zenodo.25617909) | [https://zenodo.org/records/25617909](https://zenodo.org/records/25617909) | [papers/b263/](papers/b263/) |
 | #274 | b262 | Analytical Spring-Index Optimum of a Helical Torsion Spring on an Arbor for Maximum Stored Energy at Prescribed Outside Diameter and Axial Length | [10.5281/zenodo.25617368](https://doi.org/10.5281/zenodo.25617368) | [https://zenodo.org/records/25617368](https://zenodo.org/records/25617368) | [papers/b262/](papers/b262/) |
 | #273 | b261 | Analytical Strip-Length Optimum of a Barrel-Wound Spiral Power Spring for Maximum Stored Energy at Prescribed Barrel, Arbor and Strip Thickness | [10.5281/zenodo.25616890](https://doi.org/10.5281/zenodo.25616890) | [https://zenodo.org/records/25616890](https://zenodo.org/records/25616890) | [papers/b261/](papers/b261/) |
 | #272 | b260 | Analytical Thickness Optimum of a Belleville Disc Spring for Maximum Stored Energy at Prescribed Outside Diameter and Overall Height | [10.5281/zenodo.25616138](https://doi.org/10.5281/zenodo.25616138) | [https://zenodo.org/records/25616138](https://zenodo.org/records/25616138) | [papers/b260/](papers/b260/) |
