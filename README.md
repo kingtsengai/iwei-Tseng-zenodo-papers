@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#296)
+## 2026-12-24 sprint papers (#249–#297, 49 papers)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #297 | b285 | Analytical Shaft-Diameter Optimum of a Clamp Coupling for Maximum Transmitted Torque at Prescribed Muff Outer Diameter, Muff Length and Clamping Bolts under Shaft-Torsion, Key-Shear, Key-Crushing, Friction and Muff-Torsion Limits | [10.5281/zenodo.25634134](https://doi.org/10.5281/zenodo.25634134) | [https://zenodo.org/records/25634134](https://zenodo.org/records/25634134) | [papers/b285/](papers/b285/) |
 | #296 | b284 | Analytical Shaft-Diameter Optimum of a Muff Coupling for Maximum Transmitted Torque at Prescribed Sleeve Outer Diameter and Sleeve Length under Shaft-Torsion, Key-Shear, Key-Crushing and Sleeve-Torsion Limits | [10.5281/zenodo.25633099](https://doi.org/10.5281/zenodo.25633099) | [https://zenodo.org/records/25633099](https://zenodo.org/records/25633099) | [papers/b284/](papers/b284/) |
 | #295 | b283 | Analytical Bolt-Diameter Optimum of a Rigid Flange Coupling for Maximum Transmitted Torque at Prescribed Bolt Number, Bolt-Circle Diameter and Flange Thickness under Bolt-Shear, Bolt-Crushing and Flange-Shear Limits | [10.5281/zenodo.25632266](https://doi.org/10.5281/zenodo.25632266) | [https://zenodo.org/records/25632266](https://zenodo.org/records/25632266) | [papers/b283/](papers/b283/) |
 | #294 | b282 | Analytical Pitch Optimum of a Roller Chain Drive for Maximum Transmitted Power at Prescribed Sprocket Teeth and Speed under the Tight-Side Tension Limit with Centrifugal Tension | [10.5281/zenodo.25631538](https://doi.org/10.5281/zenodo.25631538) | [https://zenodo.org/records/25631538](https://zenodo.org/records/25631538) | [papers/b282/](papers/b282/) |
