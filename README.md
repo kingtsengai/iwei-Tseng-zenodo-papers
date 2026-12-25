@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#281)
+## 2026-12-24 sprint papers (#249–#282)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #282 | b270 | Analytical Width Optimum of a Square Sunk Key for Maximum Transmitted Torque at Prescribed Shaft Diameter and Key Length under Key Shear, Key Crushing and Keyway-Weakened Shaft Torsion Limits | [10.5281/zenodo.25621001](https://doi.org/10.5281/zenodo.25621001) | [https://zenodo.org/records/25621001](https://zenodo.org/records/25621001) | [papers/b270/](papers/b270/) |
 | #281 | b269 | Analytical Diameter Optimum of a Boundary-Lubricated Journal Bearing for Maximum Radial Load at Prescribed Bearing Length under Pressure, Friction-Torque and pv Limits | [10.5281/zenodo.25620636](https://doi.org/10.5281/zenodo.25620636) | [https://zenodo.org/records/25620636](https://zenodo.org/records/25620636) | [papers/b269/](papers/b269/) |
 | #280 | b268 | Analytical Outer-Radius Optimum of a Flat Collar Thrust Bearing for Maximum Axial Load at Prescribed Inner Radius under Pressure and Friction-Torque Limits | [10.5281/zenodo.25620191](https://doi.org/10.5281/zenodo.25620191) | [https://zenodo.org/records/25620191](https://zenodo.org/records/25620191) | [papers/b268/](papers/b268/) |
 | #279 | b267 | Analytical Mean-Diameter Optimum of a Single-Start Square-Threaded Power Screw for Maximum Axial Load under Raising-Torque and Core-Stress Limits | [10.5281/zenodo.25619677](https://doi.org/10.5281/zenodo.25619677) | [https://zenodo.org/records/25619677](https://zenodo.org/records/25619677) | [papers/b267/](papers/b267/) |
