@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#280)
+## 2026-12-24 sprint papers (#249–#281)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #281 | b269 | Analytical Diameter Optimum of a Boundary-Lubricated Journal Bearing for Maximum Radial Load at Prescribed Bearing Length under Pressure, Friction-Torque and pv Limits | [10.5281/zenodo.25620636](https://doi.org/10.5281/zenodo.25620636) | [https://zenodo.org/records/25620636](https://zenodo.org/records/25620636) | [papers/b269/](papers/b269/) |
 | #280 | b268 | Analytical Outer-Radius Optimum of a Flat Collar Thrust Bearing for Maximum Axial Load at Prescribed Inner Radius under Pressure and Friction-Torque Limits | [10.5281/zenodo.25620191](https://doi.org/10.5281/zenodo.25620191) | [https://zenodo.org/records/25620191](https://zenodo.org/records/25620191) | [papers/b268/](papers/b268/) |
 | #279 | b267 | Analytical Mean-Diameter Optimum of a Single-Start Square-Threaded Power Screw for Maximum Axial Load under Raising-Torque and Core-Stress Limits | [10.5281/zenodo.25619677](https://doi.org/10.5281/zenodo.25619677) | [https://zenodo.org/records/25619677](https://zenodo.org/records/25619677) | [papers/b267/](papers/b267/) |
 | #278 | b266 | Analytical Groove-Angle Optimum of a V-Belt Drive for Maximum Transmitted Power under Belt-Tension and Flank-Pressure Limits | [10.5281/zenodo.25619121](https://doi.org/10.5281/zenodo.25619121) | [https://zenodo.org/records/25619121](https://zenodo.org/records/25619121) | [papers/b266/](papers/b266/) |
