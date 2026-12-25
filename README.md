@@ -6,10 +6,11 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#290)
+## 2026-12-24 sprint papers (#249–#291)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #291 | b279 | Analytical Diameter-Quotient Optimum of a Cylindrical Worm Gear Pair for Maximum Tangential Wheel Load at Prescribed Centre Distance, Thread and Tooth Numbers and Face Width under Wheel-Tooth Bending, Wheel-Tooth Wear and Worm-Shaft Strength Limits | [10.5281/zenodo.25628336](https://doi.org/10.5281/zenodo.25628336) | [https://zenodo.org/records/25628336](https://zenodo.org/records/25628336) | [papers/b279/](papers/b279/) |
 | #290 | b278 | Analytical Helix-Angle Optimum of a Helical Gear Pair for Maximum Tangential Tooth Load at Prescribed Pitch Diameter, Tooth Numbers and Face Width under Tooth-Bending, Tooth-Wear and Axial-Thrust Limits | [10.5281/zenodo.25627361](https://doi.org/10.5281/zenodo.25627361) | [https://zenodo.org/records/25627361](https://zenodo.org/records/25627361) | [papers/b278/](papers/b278/) |
 | #289 | b277 | Analytical Rivet-Diameter Optimum of a Single-Riveted Lap Joint for Maximum Load per Pitch at Prescribed Pitch and Plate Thickness under Plate Tearing, Rivet Shear and Rivet Crushing Limits | [10.5281/zenodo.25626524](https://doi.org/10.5281/zenodo.25626524) | [https://zenodo.org/records/25626524](https://zenodo.org/records/25626524) | [papers/b277/](papers/b277/) |
 | #288 | b276 | Analytical Bush-Length Optimum of a Bushed-Pin Flexible Coupling for Maximum Transmitted Torque at Prescribed Pin, Bush and Pitch-Circle Dimensions under Bush Bearing, Pin Bending, Pin Maximum-Shear-Stress, Pin Principal-Stress, Pin Shear, Shaft, Key and Flange Limits | [10.5281/zenodo.25625828](https://doi.org/10.5281/zenodo.25625828) | [https://zenodo.org/records/25625828](https://zenodo.org/records/25625828) | [papers/b276/](papers/b276/) |
