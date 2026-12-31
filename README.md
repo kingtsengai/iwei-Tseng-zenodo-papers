@@ -6,13 +6,15 @@
 
 This repository archives open research papers by TSENG, I-WEI that are deposited on [Zenodo](https://zenodo.org/). Each paper is released under CC BY 4.0. See [`LICENSE`](LICENSE).
 
-## 2026-12-24 sprint papers (#249–#309, 61 papers)
+## 2026-12-24 sprint papers (#249–#311, 63 papers)
 
 | Paper | ID | Title | DOI | Zenodo | Path |
 | --- | --- | --- | --- | --- | --- |
+| #311 | mwscas2027_line_comb | Condition Numbers and Orientation Rules for Line and Comb Preconditioners | [10.5281/zenodo.25848440](https://doi.org/10.5281/zenodo.25848440) | [https://zenodo.org/records/25848440](https://zenodo.org/records/25848440) | [papers/mwscas2027_line_comb/](papers/mwscas2027_line_comb/) |
+| #310 | gw_echo_o3 | Search for gravitational-wave echoes with Schwarzschild-barrier S-parameter templates in O1 and O3 data: Pipeline validation and upper limits | [10.5281/zenodo.25848344](https://doi.org/10.5281/zenodo.25848344) | [https://zenodo.org/records/25848344](https://zenodo.org/records/25848344) | [papers/gw_echo_o3/](papers/gw_echo_o3/) |
 | #309 | b297 | Cavity-Free Self-Locked Standing Waves: Breathers, Oscillons, and Scalar Geon Analogs | [10.5281/zenodo.25721383](https://doi.org/10.5281/zenodo.25721383) | [https://zenodo.org/records/25721383](https://zenodo.org/records/25721383) | [papers/b297/](papers/b297/) |
 | #308 | b296 | Gravitational-Wave Echoes from Near-Horizon Impedance Mismatch: Barrier Scattering, Cavity Modes, and Detector Forecasts | [10.5281/zenodo.25720840](https://doi.org/10.5281/zenodo.25720840) | [https://zenodo.org/records/25720840](https://zenodo.org/records/25720840) | [papers/b296/](papers/b296/) |
-| #307 | b295 | Temporal Standing Waves and Momentum Gaps: Boundary-Condition Dependence in Switched Lines | [10.5281/zenodo.25719590](https://doi.org/10.5281/zenodo.25719590) | [https://zenodo.org/records/25719590](https://zenodo.org/records/25719590) | [papers/b295/](papers/b295/) |
+| #307 | b295 | Temporal Standing Waves and Momentum Gaps: Boundary-Condition Dependence in Switched Transmission Lines | [10.5281/zenodo.25848121](https://doi.org/10.5281/zenodo.25848121) (v2); v1 [10.5281/zenodo.25719590](https://doi.org/10.5281/zenodo.25719590) | [https://zenodo.org/records/25848121](https://zenodo.org/records/25848121) | [papers/b295/](papers/b295/) |
 | #306 | b294 | Time Substrate versus Time Trajectory: Operational Decoupling, Thermodynamic Clock Bounds, and Experimental Discrimination Witnesses | [10.5281/zenodo.25718254](https://doi.org/10.5281/zenodo.25718254) | [https://zenodo.org/records/25718254](https://zenodo.org/records/25718254) | [papers/b294/](papers/b294/) |
 | #305 | b293 | Exact O(N^2) Incremental-Delta and Bitset Algorithms for the Benincasa-Dowker-Glaser Causal-Set Action and Parallel-Tempering MCMC Validation | [10.5281/zenodo.25717811](https://doi.org/10.5281/zenodo.25717811) | [https://zenodo.org/records/25717811](https://zenodo.org/records/25717811) | [papers/b293/](papers/b293/) |
 | #304 | b292 | Robust Reconstruction of Spatial Distances and Metric Geometry from Noisy and Incomplete Causal Time Separations in Flat and Weakly Curved Spacetimes | [10.5281/zenodo.25717451](https://doi.org/10.5281/zenodo.25717451) | [https://zenodo.org/records/25717451](https://zenodo.org/records/25717451) | [papers/b292/](papers/b292/) |
